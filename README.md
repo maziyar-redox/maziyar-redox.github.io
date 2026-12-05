@@ -15,6 +15,7 @@
 </p>
 
 ### Languages
+
 [![JavaScript](https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript)](https://github.com/maziyar-redox)
 [![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)](https://github.com/maziyar-redox)
 [![NodeJs](https://img.shields.io/badge/NodeJs-black?style=for-the-badge&logo=nodedotjs)](https://github.com/maziyar-redox)
@@ -26,6 +27,7 @@
 [![SQL](https://img.shields.io/badge/sql-black?style=for-the-badge&logo=mysql)](https://github.com/maziyar-redox)
 
 ### Technologies & Frameworks
+
 [![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)](https://github.com/maziyar-redox)
 [![Redux](https://img.shields.io/badge/redux-black?style=for-the-badge&logo=redux)](https://github.com/maziyar-redox)
 [![NextJs](https://img.shields.io/badge/nextjs-black?style=for-the-badge&logo=nextdotjs)](https://github.com/maziyar-redox)
@@ -42,6 +44,7 @@
 [![Django](https://img.shields.io/badge/django-black?style=for-the-badge&logo=django)](https://github.com/maziyar-redox)
 
 ### OS
+
 [![Linux](https://img.shields.io/badge/linux-black?style=for-the-badge&logo=Linux)](https://github.com/maziyar-redox)
 [![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=Windows)](https://github.com/maziyar-redox)
 
